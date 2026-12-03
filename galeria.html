@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galéria — Max Hell Tattoo</title>
+<meta name="description" content="Galéria tetovaní Max Hell Tattoo — čerstvé práce, zahojené tetovania a návrhy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="galeria.css">
+</head>
+<body>
+
+<a class="skip-link" href="#hlavny-obsah">Preskočiť na obsah</a>
+
+<header class="site-header" id="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html#uvod" class="mark" aria-label="Max Hell Tattoo — domov">
+      <img class="mark-logo" src="imgs/logo.jpg" alt="Max Hell Tattoo">
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Otvoriť menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav">
+      <a href="index.html#uvod">Úvod</a>
+      <a href="galeria.html" aria-current="page">Galéria</a>
+      <a href="index.html#starostlivost">Starostlivosť</a>
+      <a href="index.html#cennik">Cenník</a>
+      <a href="index.html#kontakt">Kontakt</a>
+      <a href="index.html#mapa">Mapa</a>
+    </nav>
+  </div>
+</header>
+
+<main id="hlavny-obsah">
+
+  <section class="gallery-hero">
+    <div class="wrap">
+      <p class="eyebrow">Práca</p>
+      <h1 class="section-title">Galéria</h1>
+      <p class="section-lede">Čerstvé motívy priamo spod ihly, zahojená koža po pár týždňoch a návrhy, ktoré ešte len čakajú na svojho nositeľa.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="filter-tabs" role="tablist" aria-label="Filter galérie">
+      <button class="filter-tab" data-filter="vsetko" role="tab" aria-selected="true">Všetko</button>
+      <button class="filter-tab" data-filter="cerstve" role="tab" aria-selected="false" id="cerstve">Čerstvé</button>
+      <button class="filter-tab" data-filter="zahojene" role="tab" aria-selected="false" id="zahojene">Zahojené</button>
+      <button class="filter-tab" data-filter="navrhy" role="tab" aria-selected="false" id="navrhy">Návrhy</button>
+    </div>
+  </div>
+
+  <section class="section gallery-section">
+    <div class="wrap">
+      <!--
+        GALLERY ITEMS
+        =============
+        Fotky sú v priečinku imgs, priamo vedľa tohto súboru (nie v podpriečinkoch).
+        Nová fotka = skopírovať súbor do imgs a pridať:
+        <figure class="gallery-item" data-category="cerstve|zahojene|navrhy">
+          <img src="imgs/<presny-nazov-suboru>.jpg" alt="Krátky popis motívu" loading="lazy">
+        </figure>
+        Kategória (data-category) musí sedieť s tlačidlami filtra vyššie.
+      -->
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <!-- Čerstvé -->
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/2025-09-29-17-30-06-929.jpg" alt="Čerstvé tetovanie 1" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20240906_114003.jpg" alt="Čerstvé tetovanie 2" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20241001_204149.jpg" alt="Čerstvé tetovanie 3" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20241105_142608.jpg" alt="Čerstvé tetovanie 4" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20241113_093159.jpg" alt="Čerstvé tetovanie 5" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20241211_135156.jpg" alt="Čerstvé tetovanie 6" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20241227_121843.jpg" alt="Čerstvé tetovanie 7" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20250225_122528.jpg" alt="Čerstvé tetovanie 8" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20250317_100310.jpg" alt="Čerstvé tetovanie 9" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20250317_172927.jpg" alt="Čerstvé tetovanie 10" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20250716_135519.jpg" alt="Čerstvé tetovanie 11" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20250820_160729.jpg" alt="Čerstvé tetovanie 12" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20250824_150753.jpg" alt="Čerstvé tetovanie 13" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20250902_154826.jpg" alt="Čerstvé tetovanie 14" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20251018_125513.jpg" alt="Čerstvé tetovanie 15" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="cerstve">
+          <img src="imgs/20260206_150109.jpg" alt="Čerstvé tetovanie 16" loading="lazy">
+        </figure>
+
+        <!-- Zahojené -->
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20230726_230821.jpg" alt="Zahojené tetovanie 1" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20230804_120421.jpg" alt="Zahojené tetovanie 2" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20230808_121538.jpg" alt="Zahojené tetovanie 3" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20231030_143250.jpg" alt="Zahojené tetovanie 4" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20231117_141123.jpg" alt="Zahojené tetovanie 5" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20240310_194301.jpg" alt="Zahojené tetovanie 6" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20240508_201354.jpg" alt="Zahojené tetovanie 7" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20240516_113502.jpg" alt="Zahojené tetovanie 8" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20240530_095729.jpg" alt="Zahojené tetovanie 9" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20240626_085905.jpg" alt="Zahojené tetovanie 10" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20240829_170159.jpg" alt="Zahojené tetovanie 11" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20240928_085346.jpg" alt="Zahojené tetovanie 12" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20241201_133453.jpg" alt="Zahojené tetovanie 13" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20250107_164625.jpg" alt="Zahojené tetovanie 14" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20250117_182224.jpg" alt="Zahojené tetovanie 15" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20250923_132721(1).jpg" alt="Zahojené tetovanie 16" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20260225_180437.jpg" alt="Zahojené tetovanie 17" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20260318_142100.jpg" alt="Zahojené tetovanie 18" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20260622_104620.jpg" alt="Zahojené tetovanie 19" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/20260622_114153.jpg" alt="Zahojené tetovanie 20" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/IMG_20241121_173106_262.jpg" alt="Zahojené tetovanie 21" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="zahojene">
+          <img src="imgs/VID_20250617_094102_714.jpg" alt="Zahojené tetovanie 22" loading="lazy">
+        </figure>
+
+        <!-- Návrh -->
+        <figure class="gallery-item" data-category="navrhy">
+          <img src="imgs/image00001.jpg" alt="Návrh tetovanie 1" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="navrhy">
+          <img src="imgs/image00002.jpg" alt="Návrh tetovanie 2" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="navrhy">
+          <img src="imgs/image00003.jpg" alt="Návrh tetovanie 3" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="navrhy">
+          <img src="imgs/image00004.jpg" alt="Návrh tetovanie 4" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="navrhy">
+          <img src="imgs/image00005.jpg" alt="Návrh tetovanie 5" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="navrhy">
+          <img src="imgs/image00006.jpg" alt="Návrh tetovanie 6" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="navrhy">
+          <img src="imgs/image00007.JPG" alt="Návrh tetovanie 7" loading="lazy">
+        </figure>
+        <figure class="gallery-item" data-category="navrhy">
+          <img src="imgs/image00029.jpeg" alt="Návrh tetovanie 8" loading="lazy">
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">Zavrieť ✕</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="year"></span> Max Hell Tattoo</span>
+    <span class="footer-dot" aria-hidden="true">•</span>
+    <a href="index.html#kontakt">Kontakt</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
